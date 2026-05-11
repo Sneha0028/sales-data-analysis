@@ -1,0 +1,16 @@
+Order ID,Category,Sub-Category,Region,Sales,Profit,Quantity,Order Year
+CA-2021-001,Furniture,Chairs,West,1200,240,3,2021
+CA-2021-002,Technology,Phones,East,850,170,2,2021
+CA-2021-003,Office Supplies,Paper,Central,150,45,10,2021
+CA-2021-004,Technology,Laptops,West,3200,960,1,2021
+CA-2021-005,Furniture,Tables,South,980,-120,2,2021
+CA-2022-001,Office Supplies,Binders,East,420,84,5,2022
+CA-2022-002,Technology,Accessories,West,1100,220,3,2022
+CA-2022-003,Furniture,Bookcases,Central,760,152,2,2022
+CA-2022-004,Office Supplies,Labels,South,85,17,8,2022
+CA-2022-005,Technology,Phones,East,920,184,2,2022
+CA-2023-001,Technology,Laptops,West,2800,840,1,2023
+CA-2023-002,Furniture,Chairs,South,1350,270,3,2023
+CA-2023-003,Office Supplies,Paper,East,200,60,15,2023
+CA-2023-004,Technology,Accessories,Central,650,130,4,2023
+CA-2023-005,Furniture,Tables,West,1100,-80,2,2023
